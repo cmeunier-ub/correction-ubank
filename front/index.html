@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>front</title>
+  </head>
+
+  <body>
+    <form id="account-form">
+      <label>Sasissez votre numéro de compte</label>
+      <input type="text" id="txt-account-number">
+      <button type="button" id="btn-load-account">Accéder à mon compte</button>
+    </form>
+
+    <div class="account-details hidden">
+      <label>Votre solde</label>
+      <div id="amount"></div>
+    </div>
+
+    <div class="options">
+      <div id="services">
+
+      </div>
+
+      <div id="purchases">
+
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+
+</html>
